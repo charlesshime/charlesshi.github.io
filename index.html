@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles Shi | THE LIFER</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 引入一个优雅的中文衬线字体增加人文气息 */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap');
+        
+        .serif { font-family: 'Noto Serif SC', serif; }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in { animation: fadeIn 1s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-[#fafafa] text-gray-800 selection:bg-indigo-100">
+
+    <nav class="max-w-4xl mx-auto px-8 py-10 flex justify-between items-center">
+        <div class="text-xl font-black tracking-widest text-indigo-900 uppercase">Charles.Shi</div>
+        <div class="space-x-8 text-xs font-bold uppercase tracking-widest text-gray-400">
+            <a href="#quotes" class="hover:text-indigo-600 transition">碎语</a>
+            <a href="mailto:your@email.com" class="hover:text-indigo-600 transition">联络</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-8 mt-16 md:mt-24">
+        
+        <section class="animate-fade-in">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8">
+                Hi, I'm <span class="text-indigo-600">THE LIFER</span>
+            </h1>
+            <div class="flex flex-wrap gap-3 mb-8">
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-xs text-gray-500">塑料砖家</span>
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-xs text-gray-500">砖栏作者</span>
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-xs text-gray-500">国际贸易</span>
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-xs text-gray-500">海外地产</span>
+                <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-xs text-gray-500">纸媒记者</span>
+                <span class="px-3 py-1 bg-indigo-50 border border-indigo-100 rounded-full text-xs text-indigo-600 italic">行吟诗人</span>
+            </div>
+            <p class="text-lg md:text-xl text-gray-500 max-w-2xl leading-relaxed serif">
+                “在多重身份的游弋中，寻找生活的真意。”
+            </p>
+        </section>
+
+        <hr class="my-20 border-gray-100">
+
+        <section id="quotes" class="animate-fade-in" style="animation-delay: 0.2s;">
+            <h2 class="text-sm font-bold tracking-[0.2em] text-gray-400 uppercase mb-12 italic">一句顶一万句 / Selected Quotes</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="group">
+                    <div class="aspect-[4/3] bg-gray-100 rounded-3xl mb-6 overflow-hidden transition-all duration-500 group-hover:shadow-2xl group-hover:-translate-y-2 flex items-center justify-center p-8 bg-gradient-to-br from-gray-50 to-gray-100 border border-gray-100">
+                        <p class="serif text-xl text-gray-600 leading-loose text-center">
+                            泥上偶然留指爪，<br>鸿飞那复计东西。
+                        </p>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 group-hover:text-indigo-600 transition">人生如逆旅</h3>
+                    <p class="text-gray-400 text-sm italic">一生三千六百日</p>
+                </div>
+
+                <div class="group">
+                    <div class="aspect-[4/3] bg-gray-100 rounded-3xl mb-6 overflow-hidden transition-all duration-500 group-hover:shadow-2xl group-hover:-translate-y-2 flex items-center justify-center p-8 bg-gradient-to-br from-gray-50 to-gray-100 border border-gray-100">
+                        <p class="serif text-xl text-gray-600 leading-loose text-center">
+                            人生到处知何似，<br>应似飞鸿踏雪泥。
+                        </p>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 group-hover:text-indigo-600 transition">我亦是行人</h3>
+                    <p class="text-gray-400 text-sm italic">— 岁月的注脚</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-4xl mx-auto px-8 py-24 mt-20 text-center border-t border-gray-100">
+        <p class="text-gray-400 text-xs tracking-widest uppercase">© 2026 Charles Shi. Beyond the Ordinary.</p>
+    </footer>
+
+</body>
+</html>
